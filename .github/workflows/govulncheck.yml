@@ -16,7 +16,7 @@ jobs:
     env:
       GOOS: linux  # Avoid platform-specific file conflicts (darwin.go/windows.go)
     steps:
-      - uses: actions/checkout@de0fac2e4500dabe0009e67214ff5f5447ce83dd # v6.0.2
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
 
       # Same spec as the release build, so this scans the toolchain that actually ships.
       - uses: actions/setup-go@d8cbb8045d7f43706b9177cceb36c1f91a6644d5 # v7.1.0
